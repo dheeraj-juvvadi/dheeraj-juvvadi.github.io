@@ -38,6 +38,8 @@
     $("#heroIntro2").textContent = p.intro2 || "";
     $("#contactAvail").textContent = p.availability || "";
     $("#contactMail").textContent = p.email || "";
+    $("#asciiArt").textContent = D.ASCII || "";
+
     // Work
     const wl = $("#workList");
     wl.replaceChildren();

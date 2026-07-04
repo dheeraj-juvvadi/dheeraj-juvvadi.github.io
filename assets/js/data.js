@@ -10,20 +10,29 @@ const PROFILE = {
   role: "Software Engineer",
   focus: "ML systems · full-stack web",
   intro:
-    "I'm Dheeraj, a software engineer in Chennai. I build ML-backed tools, dashboards, and web apps where the hard part is usually making messy data useful.",
+    "I'm Dheeraj — a software engineer in Chennai working at the seam between machine learning and the web. I like telemetry that surfaces problems early, interfaces that get out of the way, and code written like it was meant to be read.",
   intro2:
-    "Computer Science student at SRMIST. Most of my work sits between Python, product interfaces, and systems that need to be explainable when something breaks.",
+    "Currently studying Computer Science at SRMIST, shipping side-projects, and open to engineering roles.",
   location: "Chennai, IN",
   email: "dheerajchndra@gmail.com",
   github: "https://github.com/dheeraj-juvvadi",
   linkedin: "https://linkedin.com/in/dheeraj-juvvadi",
   leetcode: "https://leetcode.com/dheeraj-juvvadi",
-  availability: "Open to internships, freelance builds, and engineering collaborations",
+  availability: "Available for internships & collaborations",
 };
 
+// ASCII signature — rendered in <pre>, monospace (figlet "doom")
+const ASCII = String.raw`
+ ______ _   _  _____ ___________  ___     ___
+|  _  \ | | ||  ___|  ___| ___ \/ _ \   |_  |
+| | | || |_| || |__ | |__ | |_/ / /_\ \    | |
+| | | ||  _  ||  __||  __||    /|  _  |    | |
+| |/ / | | | || |___| |___| |\ \| | | |/\__/ /
+|___/  \_| |_|\____|\____/\_| \_\_| |_/\____/ `;
+
 const ABOUT = [
-  "I like projects where the output has to be useful, not just technically interesting: anomaly flags an operator can trust, dashboards that make the next step obvious, and interfaces that stay out of the way.",
-  "Recently that has meant flight telemetry, accident-severity models, medical inventory workflows, and a few experiments with 3D data visualisation. I usually start with the data path first, then design the interface around the decisions it needs to support.",
+  "I build software across the stack — from Python ML pipelines that reason over telemetry and vision, to React frontends that feel weightless. The throughline is making complex systems feel simple to the person on the other side of the screen.",
+  "Lately I've been deep in avionics anomaly detection, multimodal accident analysis, and 3D data visualisation. Before that, full-stack apps in healthcare and academics, and a frontend stint at Ashoka Yamaha.",
 ];
 
 const PROJECTS = [
@@ -31,7 +40,7 @@ const PROJECTS = [
     name: "Avionics Anomaly Detection",
     year: "2026",
     blurb:
-      "Flight-telemetry anomaly detection with model output checked against deterministic safety rules before the system suggests an action.",
+      "Real-time ML over flight telemetry. An ensemble of three models — PCA reconstruction, One-Class SVM and a deep network — gated by deterministic safety checks before any recommendation is made.",
     stack: ["Python", "Spark", "FastAPI", "Docker"],
     repo: "https://github.com/dheeraj-juvvadi/flight-anomaly-detection",
     live: null,
@@ -40,7 +49,7 @@ const PROJECTS = [
     name: "Accident Detection & Analysis",
     year: "2025",
     blurb:
-      "Incident detection pipeline combining YOLO vision, text classification, and tabular signals to rank severity and make the raw inputs easier to inspect.",
+      "Multimodal deep-learning system fusing YOLO vision, text classification and tabular features to detect incidents and rank severity. From raw ingestion through to visual insight.",
     stack: ["Python", "YOLOv8", "XGBoost", "NLP"],
     repo: "https://github.com/dheeraj-juvvadi/traffic-incident-detection",
     live: null,
@@ -49,7 +58,7 @@ const PROJECTS = [
     name: "MedInv",
     year: "2025",
     blurb:
-      "Medical inventory and patient-management app covering stock, orders, expiry alerts, logs, and role-based access. Built to be usable on busy screens, not just pretty screenshots.",
+      "Full-stack medical inventory and patient management — medicine tracking, orders, logs, expiry alerts, role-based access. Responsive and live in production.",
     stack: ["Next.js", "TypeScript", "MySQL"],
     repo: "https://github.com/dheeraj-juvvadi/MedInv",
     live: "https://medinv.vercel.app",
@@ -58,7 +67,7 @@ const PROJECTS = [
     name: "Multicloud Analytics",
     year: "2025",
     blurb:
-      "React and Node dashboard pulling from BigQuery, Azure Storage, and Gemini-backed summaries so cross-cloud data can be compared from one place.",
+      "Analytics dashboard unifying Google Cloud BigQuery, Azure Storage and Gemini AI — surfacing cross-cloud insight through a clean React interface over a Node backend.",
     stack: ["React", "Node.js", "BigQuery", "Azure", "Gemini"],
     repo: "https://github.com/dheeraj-juvvadi/multicloud-analytics-dashboard",
     live: null,
@@ -67,7 +76,7 @@ const PROJECTS = [
     name: "Climate Globe",
     year: "2025",
     blurb:
-      "Three.js climate globe for exploring temperature, CO2, and sea-level changes by region and decade, with short AI-generated explanations.",
+      "An interactive 3D globe visualising climate change — temperature, CO₂, sea-level rise — with AI-powered explanations. Travel decades by clicking a region.",
     stack: ["TypeScript", "Three.js", "Gemini"],
     repo: "https://github.com/dheeraj-juvvadi/climate-globe-visualizer",
     live: null,
@@ -76,7 +85,7 @@ const PROJECTS = [
     name: "Automotive Parts Detection",
     year: "2025",
     blurb:
-      "YOLOv8 detector for 49 automotive components, paired with a Flask dashboard and natural-language part matching for quicker lookup.",
+      "Real-time YOLOv8 detection across 49 automotive components, with a Flask dashboard, CAD-style 3D visualisation and natural-language part matching.",
     stack: ["Python", "YOLOv8", "Flask", "3D"],
     repo: "https://github.com/dheeraj-juvvadi/automotive-parts-detection",
     live: null,
@@ -89,14 +98,14 @@ const EXPERIENCE = [
     org: "Ashoka Yamaha",
     period: "2026",
     detail:
-      "Worked on responsive frontend features, production UI fixes, and component performance alongside design and backend teams.",
+      "Built and maintained responsive interfaces, shipped production features with the design and backend teams, and tuned component performance.",
   },
   {
     role: "Undergraduate Researcher",
     org: "SRMIST",
     period: "2025",
     detail:
-      "Worked on multi-source accident-data integration and severity prediction, from ingestion through model output and visual review.",
+      "Researched multi-source accident data integration and severity prediction, working the full pipeline from ingestion to insight.",
   },
 ];
 
@@ -107,4 +116,4 @@ const STACK = {
   Infra: ["AWS", "GCP", "Azure", "MySQL", "Docker", "Git"],
 };
 
-window.PORTFOLIO = { PROFILE, ABOUT, PROJECTS, EXPERIENCE, STACK };
+window.PORTFOLIO = { PROFILE, ASCII, ABOUT, PROJECTS, EXPERIENCE, STACK };
