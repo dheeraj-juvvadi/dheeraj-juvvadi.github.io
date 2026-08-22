@@ -21,15 +21,6 @@ const PROFILE = {
   availability: "Available for internships & collaborations",
 };
 
-// ASCII signature — rendered in <pre>, monospace (figlet "doom")
-const ASCII = String.raw`
- ______ _   _  _____ ___________  ___     ___
-|  _  \ | | ||  ___|  ___| ___ \/ _ \   |_  |
-| | | || |_| || |__ | |__ | |_/ / /_\ \    | |
-| | | ||  _  ||  __||  __||    /|  _  |    | |
-| |/ / | | | || |___| |___| |\ \| | | |/\__/ /
-|___/  \_| |_|\____|\____/\_| \_\_| |_/\____/ `;
-
 const ABOUT = [
   "I build software across the stack — from Python ML pipelines that reason over telemetry and vision, to React frontends that feel weightless. The throughline is making complex systems feel simple to the person on the other side of the screen.",
   "Lately I've been deep in avionics anomaly detection, multimodal accident analysis, and 3D data visualisation. Before that, full-stack apps in healthcare and academics, and a frontend stint at Ashoka Yamaha.",
@@ -116,4 +107,4 @@ const STACK = {
   Infra: ["AWS", "GCP", "Azure", "MySQL", "Docker", "Git"],
 };
 
-window.PORTFOLIO = { PROFILE, ASCII, ABOUT, PROJECTS, EXPERIENCE, STACK };
+window.PORTFOLIO = { PROFILE, ABOUT, PROJECTS, EXPERIENCE, STACK };
