@@ -1,0 +1,17 @@
+{
+  "name": "dheeraj-chandra-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Accessible static portfolio and resume site",
+  "type": "module",
+  "scripts": {
+    "start": "npx serve . -l 4173 --no-clipboard",
+    "test": "npm run check:links && npm run check:a11y && npm run check:interaction",
+    "check:links": "node scripts/check-links.mjs",
+    "check:a11y": "node scripts/check-a11y.mjs",
+    "check:interaction": "node scripts/check-interaction.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}
